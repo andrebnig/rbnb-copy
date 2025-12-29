@@ -1,0 +1,5 @@
+function searchListings() {
+    const location = document.getElementById('search').value;
+    alert(`Searching for listings in ${location}`);
+}
+
